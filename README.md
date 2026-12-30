@@ -22,10 +22,18 @@
 
 ## Technical Stack
 
-- **Systems:** Linux (Debian, Ubuntu) · Windows Server · VirtualBox
-- **Networking:** TCP/IP · DNS · DHCP · VLANs · Firewalls
-- **Automation:** Python · Bash · GitHub Actions · Git
-- **Web:** HTML · CSS · JavaScript
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,windows,virtualbox,python,bash,git,github,vscode,html,css,js&perline=13" alt="Linux, Debian, Ubuntu, Windows, VirtualBox, Python, Bash, Git, GitHub, VS Code, HTML, CSS, JavaScript" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TCP%2FIP-181717?style=flat-square" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/DNS-181717?style=flat-square" alt="DNS" />
+  <img src="https://img.shields.io/badge/DHCP-181717?style=flat-square" alt="DHCP" />
+  <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Network%20Configuration-5865F2?style=flat-square" alt="Network Configuration" />
+  <img src="https://img.shields.io/badge/System%20Hardening-2EA44F?style=flat-square" alt="System Hardening" />
+</p>
 
 ## Featured Projects
 
